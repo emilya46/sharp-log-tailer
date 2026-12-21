@@ -1,0 +1,13 @@
+# emilya46 local ignores (a7382f)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+.ruff_cache/
+*.log
+.coverage
